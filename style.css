@@ -1,0 +1,22 @@
+body{
+    padding: 8px;
+    margin: auto;
+    color: rgb(5, 5, 116) ;
+}
+
+header{
+    background-color: white;
+    box-shadow: 5px 5px 25px rgba(247, 212, 61, 0.281) ;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 0%;
+    color: rgb(5, 5, 116);
+}
+nav ul{
+    display: flex;
+    gap: 20px; 
+    list-style: none;
+}
