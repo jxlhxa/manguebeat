@@ -1,12 +1,23 @@
+/* cores da bandeira Recife:
+#0057B8
+#FFFFFF
+/* Vermelho */
+#FF0000
+
+/* Amarelo */
+#FFD700
+
+/* Verde */
+#008000 */
+
 body{
-    padding: 8px;
-    margin: auto;
-    color: rgb(5, 5, 116) ;
+    padding: 0px;
+    margin: 0;
 }
 
 header{
-    background-color: white;
-    box-shadow: 5px 5px 25px rgba(247, 212, 61, 0.281) ;
+    background-color: rgba(247, 241, 233, 0.199);
+    box-shadow: 5px 5px 25px rgba(223, 226, 80, 0.13) ;
     position: relative;
     display: flex;
     align-items: center;
@@ -15,8 +26,23 @@ header{
     padding: 0%;
     color: rgb(5, 5, 116);
 }
+
 nav ul{
     display: flex;
     gap: 20px; 
     list-style: none;
+}
+
+main{
+    color: rgb(5, 5, 116);
+    padding-left: 70px;
+    padding-right: 70px;
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(5, 5, 116);
+    color: azure;
 }
